@@ -6,6 +6,8 @@ from app.models import Comment
 
 
 def create_comment(db: Session, comment) -> Comment:
+    html_content = utils.markdown_to_html(post.markdown_content)
+    
     db_comment = Comment(
         content=comment.content,
         author_name=comment.author_name,
