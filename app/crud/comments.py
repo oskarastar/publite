@@ -1,12 +1,12 @@
 from typing import List, Optional
 
 from sqlalchemy.orm import Session
-
+from app import utils
 from app.models import Comment
 
 
 def create_comment(db: Session, comment) -> Comment:
-    
+    html_content = utils.markdown_to_html(post.markdown_content)
     
     db_comment = Comment(
         content=comment.content,
