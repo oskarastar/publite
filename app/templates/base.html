@@ -166,7 +166,7 @@
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      "name": "{{ settings.blog_title if settings else 'publite.me' }}",
+      "name": "{{ settings.blog_title if settings else 'web' }}",
       "url": "{{ request.base_url }}",
       {% if settings and settings.blog_description %}"description": "{{ settings.blog_description }}",{% endif %}
       "potentialAction": {
