@@ -7,14 +7,14 @@
       {% if item_type == 'post' %}
       <div class="post-meta" style="max-width: 16rem;">
         <span class="post-status">{% if item.is_published %}{{
-          'Published ' + item.published_at.strftime('%Y-%m-%d') if item.published_at else 'Published ' }}{% else
+          'Published ' + item.published_at.strftime('%d-%m-%Y') if item.published_at else 'Published ' }}{% else
           %}Draft{%
           endif
           %}</span>
       </div>
       {% else %}
       <div class="post-meta" style="max-width: 16rem;">
-        <span class="post-status">Updated {{ item.updated_at.strftime('%Y-%m-%d %H:%M') }}</span>
+        <span class="post-status">Updated {{ item.updated_at.strftime('%d-%m-%Y %H:%M') }}</span>
       </div>
       {% endif %}
     </div>
