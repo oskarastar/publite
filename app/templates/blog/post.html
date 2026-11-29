@@ -98,9 +98,22 @@
             <label for="author_name">Name</label>
             <input type="text" id="author_name" name="author_name" required>
           </div>
+          <div class="input-col">
+            {% if settings.allow_anonymous_comments %}
+            <label for="author_blog_url">publite.me Domain (optional)</label>
+            <input type="text" id="author_blog_url" name="author_blog_url" placeholder="yourblog.com">
+            {% else %}
+            <label for="author_blog_url">publite.me Domain</label>
+            <input type="text" id="author_blog_url" name="author_blog_url" placeholder="yourblog.com" required>
+            <small>Verification is required for commenting.</small>
+            {% endif %}
+          </div>
           
         </div>
-        
+        {% if settings.allow_anonymous_comments %}
+        {% else %}
+        <small>Just enter the domain (e.g., yourblog.com).</small>
+        {% endif %}
       </div>
 
       <div class="form-group">
