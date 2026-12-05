@@ -34,6 +34,7 @@ class Post(Base):
     content = Column(Text)
     markdown_content = Column(Text)
     tags = Column(String, default="")  # Comma separated
+    upper_tags = Column(String, default="")
     is_published = Column(Boolean, default=False)
     is_page = Column(Boolean, default=False)
     published_at = Column(DateTime, nullable=True)
